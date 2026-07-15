@@ -1,0 +1,8 @@
+{
+  "name": "CosmetIngredientes B2B",
+  "description": "Plataforma B2B mayorista para la distribución de insumos y activos para cosmética, con integraciones robustas de Shopify y GitHub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

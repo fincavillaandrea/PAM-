@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CosmetIngredientes B2B | Distribuidora Mayorista de Insumos Cosméticos</title>
+    <meta name="description" content="Portal de compras B2B para fabricantes y laboratorios de cosmética. Insumos premium, materias primas puras, fichas técnicas y sincronización automatizada con Shopify y GitHub.">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Syne & Plus Jakarta Sans for high-end cosmetic brand identity -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Syne"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fbf9',
+                            100: '#dcf5f0',
+                            200: '#b9ebe0',
+                            300: '#86dabf',
+                            400: '#4ec19e',
+                            500: '#14a37b', // Primary Teal Accent
+                            600: '#0d8363',
+                            700: '#0b6951',
+                            800: '#0a5441',
+                            900: '#094637',
+                            950: '#04271f',
+                        },
+                        slate: {
+                            950: '#0b0f19',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #fafbfc;
+        }
+        .heading-font {
+            font-family: 'Syne', sans-serif;
+        }
+        /* Custom thin scroller */
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="text-slate-900 antialiased overflow-x-hidden min-h-screen">
+    
+    <!-- React Mount Root -->
+    <div id="root"></div>
+
+    <!-- React App Script entrypoint -->
+    <script type="module" src="/index.tsx"></script>
+    
+</body>
+</html>
